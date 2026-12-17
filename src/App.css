@@ -1,0 +1,5 @@
+.news-card-img {
+  height: 220px;
+  object-fit: cover;
+  background-color: #e9ecef;
+}
